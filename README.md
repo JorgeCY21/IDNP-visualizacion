@@ -1,8 +1,10 @@
-Integrantes:
+# Integrantes:
 - Condorios Yllapuma Jorge Enrique
 - Umasi Coaguila Geraldine Marjorie
 
-Funcionalidad principal y descripción del código
+Link directo código principal: https://github.com/JorgeCY21/IDNP-visualizacion/blob/main/app/src/main/java/com/example/idnp/MainActivity.kt
+
+# Funcionalidad principal y descripción del código
 
 La aplicación permite modificar el nombre de un curso existente dentro de una lista predefinida de cursos relacionados con Ingeniería de Sistemas.
 El usuario ingresa el ID y el nuevo nombre del curso, y al presionar “Modificar”, la lista se actualiza automáticamente en pantalla sin necesidad de recargar la interfaz.
